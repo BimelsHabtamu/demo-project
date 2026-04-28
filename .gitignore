@@ -1,0 +1,11 @@
+node_modules/
+frontend/node_modules/
+backend/vendor/
+.env
+backend/.env
+frontend/.env
+*.sqlite
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
